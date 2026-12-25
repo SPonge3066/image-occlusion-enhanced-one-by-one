@@ -35,4 +35,4 @@
 Version information
 """
 
-__version__ = "v1.4.0+one-by-one.1.0.0"
+__version__ = "v1.4.0+one-by-one.1.0.1"

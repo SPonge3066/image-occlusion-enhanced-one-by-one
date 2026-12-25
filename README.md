@@ -1,10 +1,37 @@
-# Image Occlusion Enhanced (with One-by-one)
+# Image Occlusion Remastered
 
 Install from [AnkiWeb](https://ankiweb.net/shared/info/568126393): in Anki, Tools → Add-ons → Get Add-ons, then paste `568126393`.
 
 **This add-on is built on [Image Occlusion Enhanced](https://ankiweb.net/shared/info/1374772155) by Glutanimate.** The editor, the note type and most of the code are his work, which itself grew out of Image Occlusion 2.0 by Tiago Barroso and Simple Picture Occlusion by Steve AW. This is a separate, unofficial version with new features added. Glutanimate didn't make it and doesn't support it, so please don't send him bug reports about it. If you find it useful, please [support his work](https://www.patreon.com/glutanimate).
 
-What's new here: boxes that blend into the picture, and cards that ask the labels one at a time in the order you choose.
+It does everything the original does, with these additions.
+
+**New**
+
+- **Chameleon Boxes** take on the color of the picture around them, and keep matching as you move them.
+- **One by One** puts every label on a single card and asks them in order.
+- **Paths** let you choose that order, or make several cards from one picture.
+- **Random** asks the labels in a new order every time.
+- **Blur** hides a label by blurring it instead of covering it.
+- **Matching card background** takes its color from the edges of the picture.
+
+**Improved**
+
+- **Eyedropper:** now picks a color straight from the picture. Before, it could only copy the style of one shape to another.
+- **Toolbar:** each kind of box has its own button, and the tools stay in two fixed rows instead of shifting around. Your settings are remembered the next time you open Anki.
+- **Zoom:** pinching is smooth and stays centered on your pointer. Before, the smallest pinch jumped by a third.
+- **Undo:** now works on rotated boxes, which used to cause an error.
+
+**Not fixed yet:** the Path tool, for drawing freeform shapes, still doesn't work in this version either.
+
+## How to use it
+
+![The image occlusion icon at the end of the toolbar in Anki's Add window, and the editor it opens](docs/open-editor.png)
+
+1. In Anki, click **Add**, then click the picture icon at the end of the toolbar. You can also press Ctrl+Shift+O (Cmd+Shift+O on a Mac).
+2. Choose a picture. If you've just copied one, it opens right away.
+3. Draw boxes over the labels.
+4. Click **One by One** or **Random**. The original **Hide All, Guess One** and **Hide One, Guess One** are still there.
 
 ## Chameleon Boxes
 
@@ -40,7 +67,7 @@ Cover the picture once, then make as many paths as you like. Here path 1 follows
 
 ![The same card in dark mode, without and with the matching background](docs/background.png)
 
-The card background takes the average color of the picture's edges, so a stained slide doesn't sit in a black or white frame. This works on desktop only. You can turn it off in **Tools → Image Occlusion Enhanced (with One-by-one) Options**.
+The card background takes the average color of the picture's edges, so a stained slide doesn't sit in a black or white frame. This works on desktop only. You can turn it off in **Tools → Image Occlusion Remastered Options**.
 
 ## Putting it all together
 
@@ -64,15 +91,6 @@ Everything at once. Chameleon Boxes cover the labels, the path runs from the muc
 - **Tested on a Mac with Anki 25.09.5 and 26.11.** Windows and Linux are untested.
 - **Phones:** the reveal buttons are part of the card, so they don't need the add-on, but I haven't tested them on a phone yet. You make and edit cards on a computer.
 
-## How to use it
-
-![The image occlusion icon at the end of the toolbar in Anki's Add window, and the editor it opens](docs/open-editor.png)
-
-1. In Anki, click **Add**, then click the picture icon at the end of the toolbar. You can also press Ctrl+Shift+O (Cmd+Shift+O on a Mac).
-2. Choose a picture. If you've just copied one, it opens right away.
-3. Draw boxes over the labels.
-4. Click **One by One** or **Random**. The original **Hide All, Guess One** and **Hide One, Guess One** are still there.
-
 ## Source
 
 The add-on's full source is in [addon](addon). [CHANGES.md](addon/CHANGES.md) lists what differs from the original.
@@ -85,7 +103,7 @@ The add-on's full source is in [addon](addon). [CHANGES.md](addon/CHANGES.md) li
 
 Image Occlusion Enhanced is based on Image Occlusion 2.0 by Tiago Barroso and Simple Picture Occlusion by Steve AW. The one-by-one style of review comes from the AnKing note types.
 
-Modified in 2026. The changes are listed in CHANGES.md inside the add-on. Licensed under the GNU AGPLv3 with the original's additional terms (see LICENSE.txt). The add-on includes its full source code and comes without any warranty.
+Modified in 2026. The changes are listed in CHANGES.md inside the add-on. Licensed under the GNU AGPLv3 with the original's additional terms (see LICENSE.txt). The full source is included in the add-on. It comes without any warranty.
 
 Pictures, all from Wikimedia Commons:
 

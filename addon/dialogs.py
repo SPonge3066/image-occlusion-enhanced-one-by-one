@@ -123,7 +123,7 @@ wiki</a>."""
 
 dialog_msg["main"] = _(
     """
-<h2>Image Occlusion Enhanced (with One-by-one)</h2>
+<h2>Image Occlusion Remastered</h2>
 <p>An unofficial, modified version of <a href="https://github.com/glutanimate/image-occlusion-enhanced">Image
 Occlusion Enhanced</a> by Glutanimate, whose work this is built on. The links below are his guides to the
 original. Please do not send him problems with this version.</p>
@@ -203,7 +203,7 @@ take a while)</i>
 
 
 def ioCritical(
-    msgkey, title=_("Image Occlusion Enhanced Error"), text="", parent=None, help=None
+    msgkey, title=_("Image Occlusion Remastered Error"), text="", parent=None, help=None
 ):
     msgfunc = QMessageBox.critical
     if help:
@@ -229,7 +229,7 @@ def ioCritical(
 
 def ioAskUser(
     msgkey,
-    title=_("Image Occlusion Enhanced"),
+    title=_("Image Occlusion Remastered"),
     parent=None,
     text="",
     help="",
@@ -266,7 +266,7 @@ def ioAskUser(
 
 def ioInfo(
     msgkey,
-    title=_("Image Occlusion Enhanced"),
+    title=_("Image Occlusion Remastered"),
     text="",
     parent=None,
     buttons=None,
@@ -286,7 +286,7 @@ def ioInfo(
     return msgfunc(parent, title, text, buttons, default)
 
 
-def ioHelp(msgkey, title=_("Image Occlusion Enhanced Help"), text="", parent=None):
+def ioHelp(msgkey, title=_("Image Occlusion Remastered Help"), text="", parent=None):
     """Display an info message or a predefined help section"""
     if not parent:
         parent = mw.app.activeWindow()
