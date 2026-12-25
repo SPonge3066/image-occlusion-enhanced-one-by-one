@@ -66,9 +66,12 @@ Everything at once. Chameleon Boxes cover the labels, the path runs from the muc
 
 ## How to use it
 
-1. Open the Add window and click the image occlusion button, or press Ctrl+Shift+O (Cmd+Shift+O on a Mac).
-2. Pick a picture and draw boxes over the labels.
-3. Click **One by One** or **Random**. The original **Hide All, Guess One** and **Hide One, Guess One** are still there.
+![The image occlusion icon at the end of the toolbar in Anki's Add window, and the editor it opens](docs/open-editor.png)
+
+1. In Anki, click **Add**, then click the picture icon at the end of the toolbar. You can also press Ctrl+Shift+O (Cmd+Shift+O on a Mac).
+2. Choose a picture. If you've just copied one, it opens right away.
+3. Draw boxes over the labels.
+4. Click **One by One** or **Random**. The original **Hide All, Guess One** and **Hide One, Guess One** are still there.
 
 ## Source
 
