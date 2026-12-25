@@ -528,7 +528,7 @@ class ImgOccEdit(QDialog):
             for i in hide_on_edit:
                 i.show()
             dl_txt = _("Deck")
-            ttl = _("Image Occlusion Remastered - Add Mode")
+            ttl = _("Image Occlusion Enhanced - Add Mode")
             bl_txt = _("Add Cards:")
         else:
             for i in hide_on_add:
@@ -540,7 +540,7 @@ class ImgOccEdit(QDialog):
                     self.tedit[i].hide()
                     self.tlabel[i].hide()
             dl_txt = _("Deck for <i>Add new cards</i>")
-            ttl = _("Image Occlusion Remastered - Editing Mode")
+            ttl = _("Image Occlusion Enhanced - Editing Mode")
             bl_txt = _("Type:")
         opref = getattr(self.imgoccadd, "opref", None) or {}
         if mode != "add" and opref.get("occl_tp") == "rnd":

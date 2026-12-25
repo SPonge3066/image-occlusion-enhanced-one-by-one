@@ -1,8 +1,8 @@
 {
-  "name": "Image Occlusion Remastered",
+  "name": "Image Occlusion Enhanced (with One-by-one)",
   "package": "one_by_one_io",
   "author": "Glutanimate (original); modified by others",
-  "human_version": "1.0.1",
+  "human_version": "1.0.0",
   "homepage": "https://github.com/glutanimate/image-occlusion-enhanced",
   "conflicts": [
     "1374772155",

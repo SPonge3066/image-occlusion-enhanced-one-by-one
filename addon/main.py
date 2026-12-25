@@ -287,9 +287,9 @@ def on_show_answer(self, _old):
 
 
 def setup_menus(main_window: "AnkiQt"):
-    options_action = QAction(_("Image &Occlusion Remastered Options..."), mw)
+    options_action = QAction(_("Image &Occlusion Enhanced (with One-by-one) Options..."), mw)
     qconnect(options_action.triggered, on_io_settings)
-    help_action = QAction(_("Image &Occlusion Remastered..."), mw)
+    help_action = QAction(_("Image &Occlusion Enhanced (with One-by-one)..."), mw)
     qconnect(help_action.triggered, on_io_help)
     main_window.addonManager.setConfigAction(__name__, on_io_settings)
     main_window.form.menuTools.addAction(options_action)

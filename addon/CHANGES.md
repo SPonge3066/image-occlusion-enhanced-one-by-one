@@ -1,4 +1,4 @@
-# Image Occlusion Remastered: changes from the original
+# Image Occlusion Enhanced (with One-by-one): changes from the original
 
 This is a modified version of Image Occlusion Enhanced v1.4.0 by Aristotelis P. (Glutanimate),
 which builds on Image Occlusion 2.0 by Tiago Barroso and Simple Picture Occlusion by Steve AW.
@@ -18,7 +18,3 @@ Changed
 Added
 - card_template.py, obo_template.py, obo_flip.py, io_prefs.py, edge_background.py, edgebg.js,
   original_guard.py
-
-Versions
-- 1.0.1: renamed to Image Occlusion Remastered
-- 1.0.0: first release

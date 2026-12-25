@@ -25,7 +25,7 @@ def ask_once():
         "The two use the same button and note type, so only one can run.\n\n"
         "Turn the original off and use this version instead? "
         "Your cards stay as they are, and you can switch back any time in Tools > Add-ons.",
-        title="Image Occlusion Remastered",
+        title="Image Occlusion Enhanced (with One-by-one)",
     ):
         mw.addonManager.toggleEnabled(ORIGINAL, enable=False)
-        showInfo("Done. Please restart Anki.", title="Image Occlusion Remastered")
+        showInfo("Done. Please restart Anki.", title="Image Occlusion Enhanced (with One-by-one)")
